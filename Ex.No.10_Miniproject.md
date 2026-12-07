@@ -1,4 +1,4 @@
-# Ex.No: 10 – IMPLEMENTATION OF 2D GAME
+<img width="1600" height="849" alt="image" src="https://github.com/user-attachments/assets/ae6fd155-c79b-4921-af3b-b3c1700440b8" /># Ex.No: 10 – IMPLEMENTATION OF 2D GAME
 
 **DATE:** 7/12/2026
 
@@ -472,15 +472,10 @@ public class GridSkirmishVisual : MonoBehaviour
 
 ## OUTPUT:
 
-The game displays a 2D grid-based battlefield containing player-controlled and AI-controlled units.
+<img width="1600" height="849" alt="WhatsApp Image 2026-12-07 at 8 22 34 AM" src="https://github.com/user-attachments/assets/1d26e4da-1a49-487d-93bb-1ebc2a1b9835" />
 
-- The player can select Knight, Archer and Scout units.
-- Available movement positions are highlighted.
-- The player can move units and attack enemy units.
-- Enemy units automatically select their movements and targets using Utility-Based AI.
-- The AI considers attack opportunities, enemy threats and defensive cover.
-- The game displays AI decision scores and battle information.
-- The game ends when either team is completely defeated.
+<img width="905" height="437" alt="WhatsApp Image 2026-12-07 at 8 22 35 AM" src="https://github.com/user-attachments/assets/e649862f-c421-4ff1-93bf-268ea6a636cb" />
+
 
 ## RESULT:
 
