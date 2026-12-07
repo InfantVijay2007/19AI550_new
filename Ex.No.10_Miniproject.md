@@ -1,4 +1,4 @@
-<img width="1600" height="849" alt="image" src="https://github.com/user-attachments/assets/ae6fd155-c79b-4921-af3b-b3c1700440b8" /># Ex.No: 10 – IMPLEMENTATION OF 2D GAME
+# Ex.No: 10 – IMPLEMENTATION OF 2D GAME
 
 **DATE:** 7/12/2026
 
